@@ -1,15 +1,15 @@
 {
   "_source": "Published from the private Command Center repository, which is the SOURCE OF TRUTH for this file: it lives there as `packaging/nix/sources.json`, and is copied here by the `nix-flake` stage of that repository's release pipeline on every release. Edits made in this repository are silently overwritten by the next release — report a problem instead of patching it here.",
-  "version": "1.3.3",
-  "tag": "electron-v1.3.3",
+  "version": "1.3.4",
+  "tag": "electron-v1.3.4",
   "assets": {
     "x86_64-linux": {
-      "url": "https://github.com/command-center-ai/command-center/releases/download/electron-v1.3.3/Command-Center-1.3.3-x86_64.AppImage",
-      "hash": "sha512-UFpvJnjGiUUASVQ1IEPEBEhJZPQMJj1neLKCmatIpQa3v12wwAxMHJoLWtrdAq+b+f9qNlBG4s8X5mWKMA8UcA=="
+      "url": "https://github.com/command-center-ai/command-center/releases/download/electron-v1.3.4/Command-Center-1.3.4-x86_64.AppImage",
+      "hash": "sha512-b1UviOOwcHIItUx8eOYKQS8JgK7g9p124qdBveNCc1kP3y0U1i6nboX1MMJzRhcPV1RQpV9+m2HjKPi3fu/zCQ=="
     },
     "aarch64-linux": {
-      "url": "https://github.com/command-center-ai/command-center/releases/download/electron-v1.3.3/Command-Center-1.3.3-arm64.AppImage",
-      "hash": "sha512-xQTMypcZGbixW+KT00q/IKYfxQMy9KV1FVHzp25nPbKgSHi2OiXmcgZfbIaafozu8dHbkNKBpcVL4qUiJIWsoQ=="
+      "url": "https://github.com/command-center-ai/command-center/releases/download/electron-v1.3.4/Command-Center-1.3.4-arm64.AppImage",
+      "hash": "sha512-dqL6c2BmeyPr5j5to1i/m81Ab2KF48NNl2AY818QIqtJcJvI2KWurR0LK7HQKJtNHb8UyMTdnkOkyQT3ulq07Q=="
     }
   }
 }
